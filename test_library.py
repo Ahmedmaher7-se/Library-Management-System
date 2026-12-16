@@ -96,3 +96,7 @@ def test_search_books(lib):
 
 # Since the library contains Dune, the expected result is:
 # ["Dune"]
+
+def test_duplicate_title_is_not_added(lib):
+    lib.add_book(Book("dune", "Frank Herbert", 1965))
+    assert len(lib.books) == 1

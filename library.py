@@ -13,8 +13,13 @@ class Library:
         self.books = []
 
     def add_book(self, book):
-        self.books.append(book)
+        if any(b.title.lower() == book.title.lower() for b in self.books):
+            print(f"Book '{book.title}' already exists.")
+            return
 
+        self.books.append(book)
+        print("Book added successfully!")
+        
     def remove_book(self, title):
         for book in self.books:
             if book.title.lower() == title.lower():
