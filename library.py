@@ -30,6 +30,9 @@ class Library:
                 return
         print(f"Book '{title}' not found.")
 
+    def search_books(self, word):
+        return [book for book in self.books if word.lower() in book.title.lower()]    
+
     def show_books(self):
         if not self.books:
             print("The library is empty.")
