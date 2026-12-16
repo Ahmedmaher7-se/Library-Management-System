@@ -6,7 +6,7 @@ def add(lib):
     author = input("Enter author: ")
     year = input("Enter year: ")
     while not year.isdecimal():
-        year = input("Year must be a number. Enter year: ")
+        year = input("Year must be a number. Enter year: ")    # week 3
     year = int(year)
     book = Book(title, author, year)
 
