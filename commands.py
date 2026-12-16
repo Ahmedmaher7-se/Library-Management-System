@@ -4,7 +4,10 @@ from json_storage import add_book as add_book_to_json, remove_book as remove_boo
 def add(lib):
     title = input("Enter title: ")
     author = input("Enter author: ")
-    year = int(input("Enter year: "))
+    year = input("Enter year: ")
+    while not year.isdecimal():
+        year = input("Year must be a number. Enter year: ")
+    year = int(year)
     book = Book(title, author, year)
 
     lib.add_book(book)
