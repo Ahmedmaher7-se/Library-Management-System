@@ -139,3 +139,5 @@ The Master and Margarita — Mikhail Bulgakov (1967)
 
 ## Author
 Bohdan Borsuk
+
+Original project by barsuchellos
