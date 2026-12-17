@@ -100,3 +100,7 @@ def test_search_books(lib):
 def test_duplicate_title_is_not_added(lib):
     lib.add_book(Book("dune", "Frank Herbert", 1965))
     assert len(lib.books) == 1
+
+def test_blank_title_is_not_added(lib):
+    lib.add_book(Book("   ", "Unknown Author", 2025))
+    assert len(lib.books) == 1    

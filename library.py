@@ -13,9 +13,13 @@ class Library:
         self.books = []
 
     def add_book(self, book):
+        if not book.title.strip():
+           print("Book title cannot be empty.")
+           return
+
         if any(b.title.lower() == book.title.lower() for b in self.books):
-            print(f"Book '{book.title}' already exists.")
-            return
+          print(f"Book '{book.title}' already exists.")
+          return
 
         self.books.append(book)
         print("Book added successfully!")
